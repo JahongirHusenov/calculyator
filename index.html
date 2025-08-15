@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kankulyator</title>
+    <style>
+        body{
+          background-color: blue;  
+        }
+    </style>
+</head>
+<body>
+    <div style="margin-left: 30%; margin-top: 7%; border: 1px solid black; background-color: black; width: 37%; padding: 5%; border-radius: 10px;">
+    <table >
+        <tr>
+            <input id="result" style="width: 96%; text-align: right; height: 100px; border-radius: 10px; font-size: 35px; "  type="text" placeholder="0">
+            <th><button onclick="key(`(`)" style="width: 110px; height: 100px; border-radius: 20px; color: aliceblue; font-weight: bold; font-size: 20px; background-color: rgb(56, 56, 56); border:  1px solid black;">(</button></th>
+            <th><button onclick="key(`)`)" style="width: 110px; height: 100px; border-radius: 20px; color: aliceblue; font-weight: bold; font-size: 20px; background-color: rgb(56, 56, 56); border:  1px solid black;">)</button></th>
+            <th><button onclick="bos()" style="width: 110px; height: 100px; border-radius: 20px; color: aliceblue; font-weight: bold; font-size: 20px; background-color: rgb(173, 173, 14); border:  1px solid black;">AC</button></th>
+            <th><button onclick="qani()" style="width: 110px; height: 100px; border-radius: 20px; color: aliceblue; font-weight: bold; font-size: 20px; background-color: rgb(173, 173, 14); border:  1px solid black;">DEL</button></th>
+            <th><button onclick="davay(`/`)" style="width: 110px; height: 100px; border-radius: 20px; color: aliceblue; font-weight: bold; font-size: 20px; background-color: rgb(173, 173, 14); border:  1px solid black;">/</button></th>
+            <th><button onclick="davay(`*`)"  style="width: 110px; height: 100px; border-radius: 20px; color: aliceblue; font-weight: bold; font-size: 20px; background-color: rgb(173, 173, 14); border: 1px solid black;"> *</button></th>
+        </tr>
+    </table>
+    <table >
+        <tr>
+            <th><button onclick="kvadrat2()" style="width: 110px; height: 100px; border-radius: 20px; color: aliceblue; font-weight: bold; font-size: 20px; background-color: rgb(56, 56, 56); border:  1px solid black;">^2</button></th>
+            <th><button onclick="kvadrat3()" style="width: 110px; height: 100px; border-radius: 20px; color: aliceblue; font-weight: bold; font-size: 20px; background-color: rgb(56, 56, 56); border:  1px solid black;">^3</button></th>
+            <th><button onclick="bu(`7`)" style="width: 110px; height: 100px; border-radius: 20px; color: aliceblue; font-weight: bold; font-size: 20px; background-color: rgb(104, 104, 101); border:  1px solid black;">7</button></th>
+            <th><button onclick="hosh(`8`)" style="width: 110px; height: 100px; border-radius: 20px; color: aliceblue; font-weight: bold; font-size: 20px; background-color: rgb(104, 104, 101); border:  1px solid black;">8</button></th>
+            <th><button onclick="son9(`9`)" style="width: 110px; height: 100px; border-radius: 20px; color: aliceblue; font-weight: bold; font-size: 20px; background-color: rgb(104, 104, 101); border:  1px solid black;">9</button></th>
+            <th><button onclick="minus(`-`)" style="width: 110px; height: 100px; border-radius: 20px; color: aliceblue; font-weight: bold; font-size: 20px; background-color: rgb(173, 173, 14); border:  1px solid black;">-</button></th>
+        </tr>
+    </table>
+
+    <table >
+        <tr>
+            <th><button style="width: 110px; height: 100px; border-radius: 20px; color: aliceblue; font-weight: bold; font-size: 20px; background-color: rgb(56, 56, 56); border:  1px solid black;"><span>&#10003;</span></button></th>
+            <th><button style="width: 110px; height: 100px; border-radius: 20px; color: aliceblue; font-weight: bold; font-size: 20px; background-color: rgb(56, 56, 56); border:  1px solid black;"><span>&#8731</span></button></th>
+            <th><button onclick="olti(`6`)" style="width: 110px; height: 100px; border-radius: 20px; color: aliceblue; font-weight: bold; font-size: 20px; background-color: rgb(104, 104, 101); border:  1px solid black;">6</button></th>
+            <th><button onclick="besh(`5`)" style="width: 110px; height: 100px; border-radius: 20px; color: aliceblue; font-weight: bold; font-size: 20px; background-color: rgb(104, 104, 101); border:  1px solid black;">5</button></th>
+            <th><button onclick="turt(`4`)" style="width: 110px; height: 100px; border-radius: 20px; color: aliceblue; font-weight: bold; font-size: 20px; background-color: rgb(104, 104, 101); border:  1px solid black;">4</button></th>
+            <th><button onclick="plus(`+`)" style="width: 110px; height: 100px; border-radius: 20px; color: aliceblue; font-weight: bold; font-size: 20px; background-color: rgb(173, 173, 14); border:  1px solid black;">+</button></th>
+        </tr>
+    </table>
+
+    <table >
+        <tr>
+            <th><button style="width: 110px; height: 100px; border-radius: 20px; color: aliceblue; font-weight: bold; font-size: 20px; background-color: rgb(56, 56, 56); border:  1px solid black;">!</button></th>
+            <th><button style="width: 110px; height: 100px; border-radius: 20px; color: aliceblue; font-weight: bold; font-size: 20px; background-color: rgb(56, 56, 56); border:  1px solid black;">sin(</button></th>
+            <th><button onclick="bir(`1`)" style="width: 110px; height: 100px; border-radius: 20px; color: aliceblue; font-weight: bold; font-size: 20px; background-color: rgb(104, 104, 101); border:  1px solid black;">1</button></th>
+            <th><button onclick="ikki(`2`)" style="width: 110px; height: 100px; border-radius: 20px; color: aliceblue; font-weight: bold; font-size: 20px; background-color: rgb(104, 104, 101); border:  1px solid black;">2</button></th>
+            <th><button onclick="uch(`3`)" style="width: 110px; height: 100px; border-radius: 20px; color: aliceblue; font-weight: bold; font-size: 20px; background-color: rgb(104, 104, 101); border:  1px solid black;">3</button></th>
+            <th><button onclick="Hisobla()" style="width: 110px; height: 205px; border-radius: 20px; color: aliceblue; font-weight: bold; font-size: 20px; background-color: rgb(219, 16, 16); border:  1px solid black; position: absolute; margin-top: -50px;">=</button></th>
+        </tr>
+    </table>
+
+    <table >
+        <tr>
+            <th><button style="width: 110px; height: 100px; border-radius: 20px; color: aliceblue; font-weight: bold; font-size: 20px; background-color: rgb(56, 56, 56); border:  1px solid black;">cos(</button></th>
+            <th><button style="width: 110px; height: 100px; border-radius: 20px; color: aliceblue; font-weight: bold; font-size: 20px; background-color: rgb(56, 56, 56); border:  1px solid black;">tan(</button></th>
+            <th><button onclick="nol(`0`)" style="width: 225px; height: 100px; border-radius: 20px; color: aliceblue; font-weight: bold; font-size: 20px; background-color: rgb(104, 104, 101); border:  1px solid black;">0</button></th>
+            <th><button onclick="nuqta(`.`)" style="width: 110px; height: 100px; border-radius: 20px; color: aliceblue; font-weight: bold; font-size: 20px; background-color: rgb(104, 104, 101); border:  1px solid black;">.</button></th>
+           
+        </tr>
+    </table>
+    </div>
+
+    <script>
+        function key(number) {
+            let result = document.getElementById(`result`)
+            result.value += number
+        }
+        function bos() {
+            let result = document.getElementById('result');
+            result.value = "";
+        }
+
+        function qani() {
+           let result = document.getElementById('result');
+           result.value = result.value.slice(0, -1);
+        }
+        function davay(number) {
+            let result = document.getElementById(`result`)
+            result.value += number
+        }
+
+        function bu(number) {
+            let result = document.getElementById(`result`)
+            result.value += number
+        }
+        function Hisobla() {
+            let result = document.getElementById('result');
+         try {
+            result.value = eval(result.value);
+        }   catch {
+            }
+        }
+        function hosh(number) {
+            let result = document.getElementById(`result`)
+            result.value += number
+        }
+        function kvadrat2() {
+            let result = document.getElementById('result');
+            result.value = Math.pow(Number(result.value), 2);
+        }
+        function kvadrat3() {
+            let result = document.getElementById('result');
+            result.value = Math.pow(Number(result.value), 3);
+        }
+        function son9(number) {
+            let result = document.getElementById(`result`)
+            result.value += number
+        }
+        function minus(number) {
+            let result = document.getElementById(`result`)
+            result.value += number
+        }
+        function olti(number) {
+            let result = document.getElementById(`result`)
+            result.value += number
+        }
+        function besh(number) {
+            let result = document.getElementById(`result`)
+            result.value += number
+        }
+        function turt(number) {
+            let result = document.getElementById(`result`)
+            result.value += number
+        }
+        function plus(number) {
+            let result = document.getElementById(`result`)
+            result.value += number
+        }
+        function bir(number) {
+            let result = document.getElementById(`result`)
+            result.value += number
+        }
+        function ikki(number) {
+            let result = document.getElementById(`result`)
+            result.value += number
+        }
+        function uch(number) {
+            let result = document.getElementById(`result`)
+            result.value += number
+        }
+        function nol(number) {
+            let result = document.getElementById(`result`)
+            result.value += number
+        }
+        function nuqta(number) {
+            let result = document.getElementById(`result`)
+            result.value += number
+        }
+    </script>
+</body>
+</html>
